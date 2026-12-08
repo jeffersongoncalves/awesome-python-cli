@@ -4,11 +4,10 @@
 
 > Command-line tools built in **Python**, published on PyPI.
 
-**2** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
+**1** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
 | Project | Release | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Pypdf Merge CLI**](https://github.com/jeffersongoncalves/pypdf-merge-cli) | `0.1.0` | ![Downloads](https://img.shields.io/pypi/dm/pypdf-merge-cli.svg?style=flat-square) | ⭐ 1 |
 | [**Svg2Png CLI**](https://github.com/jeffersongoncalves/svg2png-cli) | `v0.1.1` | ![Downloads](https://img.shields.io/pypi/dm/svg2png-cli.svg?style=flat-square) | ⭐ 1 |
 
 ---
