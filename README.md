@@ -6,7 +6,7 @@
 
 **0** open source projects by [Jefferson Gonçalves](https://github.com/jeffersongoncalves). [Sponsor the work](https://github.com/sponsors/jeffersongoncalves) 💜
 
-
+_No projects in this list right now. The tools that were here moved to [Awesome Rust CLI Projects](https://github.com/jeffersongoncalves/awesome-rust-cli)._
 
 ---
 
