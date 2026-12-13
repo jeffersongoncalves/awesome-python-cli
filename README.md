@@ -8,6 +8,15 @@
 
 _No projects in this list right now. The tools that were here moved to [Awesome Rust CLI Projects](https://github.com/jeffersongoncalves/awesome-rust-cli)._
 
+## 🗄️ Archived (2)
+
+Read-only on GitHub, no longer maintained. Use the replacement instead.
+
+| Project | Replaced by |
+|:--|:--:|
+| [**Pypdf Merge CLI**](https://github.com/jeffersongoncalves/pypdf-merge-cli) | [**pdf-merge-rust**](https://github.com/jeffersongoncalves/pdf-merge-rust) |
+| [**Svg2Png CLI**](https://github.com/jeffersongoncalves/svg2png-cli) | [**svg2png-rust**](https://github.com/jeffersongoncalves/svg2png-rust) |
+
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-12. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-13. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
